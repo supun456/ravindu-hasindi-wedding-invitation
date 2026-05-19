@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Ravindu &amp; Hasindi | Wedding Invitation · 11.09.2027</title>
+  <meta name="description" content="You are cordially invited to the wedding of Ravindu Periyapperuma & Hasindi Rathnayaka on September 11, 2027 at The Covanro, Katunayake, Sri Lanka."/>
+  <meta property="og:title" content="Ravindu & Hasindi — Wedding Invitation"/>
+  <meta property="og:description" content="Join us on September 11, 2027 at The Covanro, Katunayake, Sri Lanka."/>
+  <meta property="og:type" content="website"/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💍</text></svg>"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cinzel+Decorative:wght@400;700&family=Poppins:wght@300;400;500&family=Noto+Sans+Sinhala:wght@700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════
+     STAGE 0 — LOADING SCREEN
+═══════════════════════════════════════════════════════════ -->
+<div id="loadScreen">
+  <svg class="load-lotus" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+    <ellipse class="lp lp1" cx="80" cy="80" rx="14" ry="42" transform="rotate(0,80,80)"/>
+    <ellipse class="lp lp2" cx="80" cy="80" rx="14" ry="42" transform="rotate(45,80,80)"/>
+    <ellipse class="lp lp3" cx="80" cy="80" rx="14" ry="42" transform="rotate(90,80,80)"/>
+    <ellipse class="lp lp4" cx="80" cy="80" rx="14" ry="42" transform="rotate(135,80,80)"/>
+    <ellipse class="lp lp5" cx="80" cy="80" rx="14" ry="42" transform="rotate(180,80,80)"/>
+    <ellipse class="lp lp6" cx="80" cy="80" rx="14" ry="42" transform="rotate(225,80,80)"/>
+    <ellipse class="lp lp7" cx="80" cy="80" rx="14" ry="42" transform="rotate(270,80,80)"/>
+    <ellipse class="lp lp8" cx="80" cy="80" rx="14" ry="42" transform="rotate(315,80,80)"/>
+    <circle cx="80" cy="80" r="14" fill="#D4AF37"/>
+  </svg>
+  <p class="load-text">Preparing something beautiful…</p>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     STAGE 1 — INVITATION COVER
+═══════════════════════════════════════════════════════════ -->
+<div id="inviteCover">
+  <canvas id="coverCanvas"></canvas>
+
+  <!-- Card itself -->
+  <div id="inviteCard">
+    <!-- Top arch ornament -->
+    <div class="card-arch">
+      <svg viewBox="0 0 300 80" xmlns="http://www.w3.org/2000/svg">
+        <path d="M10,70 Q150,-20 290,70" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity=".7"/>
+        <path d="M30,70 Q150,0 270,70"  fill="none" stroke="#D4AF37" stroke-width="1"   opacity=".4"/>
+        <!-- lotus center -->
+        <ellipse cx="150" cy="22" rx="8" ry="18" fill="#D4AF37" opacity=".6"/>
+        <ellipse cx="150" cy="22" rx="8" ry="18" transform="rotate(45,150,22)"  fill="#D4AF37" opacity=".4"/>
+        <ellipse cx="150" cy="22" rx="8" ry="18" transform="rotate(90,150,22)"  fill="#D4AF37" opacity=".6"/>
+        <ellipse cx="150" cy="22" rx="8" ry="18" transform="rotate(135,150,22)" fill="#D4AF37" opacity=".4"/>
+        <circle  cx="150" cy="22" r="6" fill="#D4AF37"/>
+        <!-- side peacock feathers simplified -->
+        <path d="M60,60 Q40,20 55,5"   fill="none" stroke="#D4AF37" stroke-width="1.2" opacity=".5"/>
+        <path d="M80,60 Q65,25 75,10"  fill="none" stroke="#D4AF37" stroke-width="1"   opacity=".4"/>
+        <path d="M240,60 Q260,20 245,5" fill="none" stroke="#D4AF37" stroke-width="1.2" opacity=".5"/>
+        <path d="M220,60 Q235,25 225,10" fill="none" stroke="#D4AF37" stroke-width="1" opacity=".4"/>
+        <circle cx="55"  cy="5"  r="3" fill="#D4AF37" opacity=".6"/>
+        <circle cx="75"  cy="10" r="2.5" fill="#D4AF37" opacity=".5"/>
+        <circle cx="245" cy="5"  r="3" fill="#D4AF37" opacity=".6"/>
+        <circle cx="225" cy="10" r="2.5" fill="#D4AF37" opacity=".5"/>
+      </svg>
+    </div>
+
+    <!-- Monogram -->
+    <div class="card-mono">R &amp; H</div>
+
+    <!-- Ornamental divider -->
+    <div class="card-divider">
+      <svg viewBox="0 0 220 16" xmlns="http://www.w3.org/2000/svg">
+        <line x1="0"   y1="8" x2="70"  y2="8" stroke="#D4AF37" stroke-width="1" opacity=".6"/>
+        <path d="M78,8 L84,3 L90,8 L84,13Z" fill="#D4AF37" opacity=".8"/>
+        <circle cx="110" cy="8" r="4" fill="none" stroke="#D4AF37" stroke-width="1.5"/>
+        <circle cx="110" cy="8" r="1.5" fill="#D4AF37"/>
+        <path d="M130,8 L136,3 L142,8 L136,13Z" fill="#D4AF37" opacity=".8"/>
+        <line x1="150" y1="8" x2="220" y2="8" stroke="#D4AF37" stroke-width="1" opacity=".6"/>
+      </svg>
+    </div>
+
+    <p class="card-invite-txt">You Are Invited</p>
+    <p class="card-names-sm">Ravindu &amp; Hasindi</p>
+    <p class="card-date-sm">11 · September · 2027</p>
+
+    <!-- Bottom ornament -->
+    <div class="card-bottom-orn">
+      <svg viewBox="0 0 300 60" xmlns="http://www.w3.org/2000/svg">
+        <path d="M10,10 Q150,70 290,10" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity=".7"/>
+        <path d="M30,10 Q150,60 270,10" fill="none" stroke="#D4AF37" stroke-width="1"   opacity=".4"/>
+        <!-- moonstone -->
+        <ellipse cx="150" cy="40" rx="30" ry="12" fill="none" stroke="#D4AF37" stroke-width="1" opacity=".5"/>
+        <path d="M120,40 Q135,28 150,40 Q165,52 180,40" fill="none" stroke="#D4AF37" stroke-width="1.2" opacity=".6"/>
+        <!-- steps inside moonstone -->
+        <path d="M130,40 Q140,32 150,40 Q160,48 170,40" fill="none" stroke="#D4AF37" stroke-width="0.8" opacity=".4"/>
+        <!-- animals on moonstone (simplified) -->
+        <path d="M122,40 Q118,36 125,34" fill="none" stroke="#D4AF37" stroke-width="1" opacity=".5"/>
+        <path d="M178,40 Q182,36 175,34" fill="none" stroke="#D4AF37" stroke-width="1" opacity=".5"/>
+      </svg>
+    </div>
+
+    <!-- Corner ornaments -->
+    <div class="card-corner tl"><svg viewBox="0 0 50 50"><path d="M4,46 L4,4 L46,4" fill="none" stroke="#D4AF37" stroke-width="1.5"/><circle cx="4" cy="4" r="2.5" fill="#D4AF37"/><circle cx="4" cy="25" r="1.5" fill="#D4AF37" opacity=".5"/><circle cx="25" cy="4" r="1.5" fill="#D4AF37" opacity=".5"/></svg></div>
+    <div class="card-corner tr"><svg viewBox="0 0 50 50"><path d="M46,46 L46,4 L4,4"  fill="none" stroke="#D4AF37" stroke-width="1.5"/><circle cx="46" cy="4" r="2.5" fill="#D4AF37"/><circle cx="46" cy="25" r="1.5" fill="#D4AF37" opacity=".5"/><circle cx="25" cy="4" r="1.5" fill="#D4AF37" opacity=".5"/></svg></div>
+    <div class="card-corner bl"><svg viewBox="0 0 50 50"><path d="M4,4 L4,46 L46,46"  fill="none" stroke="#D4AF37" stroke-width="1.5"/><circle cx="4" cy="46" r="2.5" fill="#D4AF37"/><circle cx="4" cy="25" r="1.5" fill="#D4AF37" opacity=".5"/><circle cx="25" cy="46" r="1.5" fill="#D4AF37" opacity=".5"/></svg></div>
+    <div class="card-corner br"><svg viewBox="0 0 50 50"><path d="M46,4 L46,46 L4,46"  fill="none" stroke="#D4AF37" stroke-width="1.5"/><circle cx="46" cy="46" r="2.5" fill="#D4AF37"/><circle cx="46" cy="25" r="1.5" fill="#D4AF37" opacity=".5"/><circle cx="25" cy="46" r="1.5" fill="#D4AF37" opacity=".5"/></svg></div>
+
+    <!-- Tap cue -->
+    <div class="tap-cue">
+      <div class="tap-ring"></div>
+      <span>Tap to Open</span>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     STAGE 2 — DOORS
+═══════════════════════════════════════════════════════════ -->
+<div id="doorStage" aria-hidden="true">
+  <canvas id="doorSparkCanvas"></canvas>
+
+  <div class="door-frame-outer">
+    <!-- Left Door -->
+    <div class="door door-l" id="doorLeft">
+      <div class="door-surface">
+        <svg viewBox="0 0 200 480" xmlns="http://www.w3.org/2000/svg" class="door-svg">
+          <!-- Door body -->
+          <rect x="0" y="0" width="200" height="480" fill="#3D1A0A"/>
+          <!-- Gold frame border -->
+          <rect x="4" y="4" width="192" height="472" fill="none" stroke="#D4AF37" stroke-width="3"/>
+          <rect x="10" y="10" width="180" height="460" fill="none" stroke="#D4AF37" stroke-width="1" opacity=".5"/>
+          <!-- Top arch panel -->
+          <rect x="16" y="16" width="168" height="140" rx="4" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity=".7"/>
+          <!-- Lotus in arch panel -->
+          <ellipse cx="100" cy="56" rx="10" ry="28" fill="#D4AF37" opacity=".4"/>
+          <ellipse cx="100" cy="56" rx="10" ry="28" transform="rotate(45,100,56)"  fill="#D4AF37" opacity=".3"/>
+          <ellipse cx="100" cy="56" rx="10" ry="28" transform="rotate(90,100,56)"  fill="#D4AF37" opacity=".4"/>
+          <ellipse cx="100" cy="56" rx="10" ry="28" transform="rotate(135,100,56)" fill="#D4AF37" opacity=".3"/>
+          <circle cx="100" cy="56" r="10" fill="#D4AF37" opacity=".6"/>
+          <!-- Floral scrolls in arch -->
+          <path d="M30,130 Q50,100 70,120 Q90,140 100,110" fill="none" stroke="#D4AF37" stroke-width="1.2" opacity=".5"/>
+          <path d="M170,130 Q150,100 130,120 Q110,140 100,110" fill="none" stroke="#D4AF37" stroke-width="1.2" opacity=".5"/>
+          <circle cx="30"  cy="130" r="3" fill="#D4AF37" opacity=".5"/>
+          <circle cx="170" cy="130" r="3" fill="#D4AF37" opacity=".5"/>
+          <!-- Middle panel -->
+          <rect x="16" y="168" width="168" height="170" rx="4" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity=".7"/>
+          <!-- Kandyan floral pattern in middle -->
+          <path d="M100,185 Q120,200 100,220 Q80,200 100,185Z" fill="#D4AF37" opacity=".25"/>
+          <path d="M100,220 Q120,240 100,260 Q80,240 100,220Z" fill="#D4AF37" opacity=".2"/>
+          <path d="M70,200 Q85,215 70,230 Q55,215 70,200Z" fill="#D4AF37" opacity=".18"/>
+          <path d="M130,200 Q145,215 130,230 Q115,215 130,200Z" fill="#D4AF37" opacity=".18"/>
+          <!-- center circle -->
+          <circle cx="100" cy="253" r="18" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity=".5"/>
+          <circle cx="100" cy="253" r="10" fill="none" stroke="#D4AF37" stroke-width="1" opacity=".4"/>
+          <circle cx="100" cy="253" r="4"  fill="#D4AF37" opacity=".5"/>
+          <!-- diagonal lines -->
+          <line x1="16" y1="168" x2="184" y2="338" stroke="#D4AF37" stroke-width="0.5" opacity=".1"/>
+          <line x1="184" y1="168" x2="16" y2="338" stroke="#D4AF37" stroke-width="0.5" opacity=".1"/>
+          <!-- Bottom panel -->
+          <rect x="16" y="350" width="168" height="114" rx="4" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity=".7"/>
+          <!-- Peacock tail in bottom -->
+          <path d="M60,420 Q80,380 100,420 Q120,460 140,420" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity=".45"/>
+          <path d="M70,420 Q85,390 100,420 Q115,450 130,420" fill="none" stroke="#D4AF37" stroke-width="1"   opacity=".3"/>
+          <circle cx="60"  cy="420" r="4" fill="#D4AF37" opacity=".4"/>
+          <circle cx="100" cy="420" r="5" fill="#D4AF37" opacity=".5"/>
+          <circle cx="140" cy="420" r="4" fill="#D4AF37" opacity=".4"/>
+          <!-- Door handle (right side) -->
+          <circle cx="178" cy="240" r="8" fill="#D4AF37" opacity=".9"/>
+          <circle cx="178" cy="240" r="5" fill="#B8960C" opacity=".9"/>
+          <rect x="174" y="248" width="8" height="18" rx="2" fill="#D4AF37" opacity=".8"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Right Door -->
+    <div class="door door-r" id="doorRight">
+      <div class="door-surface">
+        <svg viewBox="0 0 200 480" xmlns="http://www.w3.org/2000/svg" class="door-svg">
+          <rect x="0" y="0" width="200" height="480" fill="#3D1A0A"/>
+          <rect x="4" y="4" width="192" height="472" fill="none" stroke="#D4AF37" stroke-width="3"/>
+          <rect x="10" y="10" width="180" height="460" fill="none" stroke="#D4AF37" stroke-width="1" opacity=".5"/>
+          <!-- Top arch panel -->
+          <rect x="16" y="16" width="168" height="140" rx="4" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity=".7"/>
+          <ellipse cx="100" cy="56" rx="10" ry="28" fill="#D4AF37" opacity=".4"/>
+          <ellipse cx="100" cy="56" rx="10" ry="28" transform="rotate(45,100,56)"  fill="#D4AF37" opacity=".3"/>
+          <ellipse cx="100" cy="56" rx="10" ry="28" transform="rotate(90,100,56)"  fill="#D4AF37" opacity=".4"/>
+          <ellipse cx="100" cy="56" rx="10" ry="28" transform="rotate(135,100,56)" fill="#D4AF37" opacity=".3"/>
+          <circle cx="100" cy="56" r="10" fill="#D4AF37" opacity=".6"/>
+          <path d="M30,130 Q50,100 70,120 Q90,140 100,110"  fill="none" stroke="#D4AF37" stroke-width="1.2" opacity=".5"/>
+          <path d="M170,130 Q150,100 130,120 Q110,140 100,110" fill="none" stroke="#D4AF37" stroke-width="1.2" opacity=".5"/>
+          <circle cx="30"  cy="130" r="3" fill="#D4AF37" opacity=".5"/>
+          <circle cx="170" cy="130" r="3" fill="#D4AF37" opacity=".5"/>
+          <!-- Middle -->
+          <rect x="16" y="168" width="168" height="170" rx="4" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity=".7"/>
+          <path d="M100,185 Q120,200 100,220 Q80,200 100,185Z" fill="#D4AF37" opacity=".25"/>
+          <path d="M100,220 Q120,240 100,260 Q80,240 100,220Z" fill="#D4AF37" opacity=".2"/>
+          <path d="M70,200 Q85,215 70,230 Q55,215 70,200Z" fill="#D4AF37" opacity=".18"/>
+          <path d="M130,200 Q145,215 130,230 Q115,215 130,200Z" fill="#D4AF37" opacity=".18"/>
+          <circle cx="100" cy="253" r="18" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity=".5"/>
+          <circle cx="100" cy="253" r="10" fill="none" stroke="#D4AF37" stroke-width="1"   opacity=".4"/>
+          <circle cx="100" cy="253" r="4"  fill="#D4AF37" opacity=".5"/>
+          <line x1="16" y1="168" x2="184" y2="338" stroke="#D4AF37" stroke-width="0.5" opacity=".1"/>
+          <line x1="184" y1="168" x2="16" y2="338" stroke="#D4AF37" stroke-width="0.5" opacity=".1"/>
+          <!-- Bottom -->
+          <rect x="16" y="350" width="168" height="114" rx="4" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity=".7"/>
+          <path d="M60,420 Q80,380 100,420 Q120,460 140,420" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity=".45"/>
+          <path d="M70,420 Q85,390 100,420 Q115,450 130,420" fill="none" stroke="#D4AF37" stroke-width="1"   opacity=".3"/>
+          <circle cx="60"  cy="420" r="4" fill="#D4AF37" opacity=".4"/>
+          <circle cx="100" cy="420" r="5" fill="#D4AF37" opacity=".5"/>
+          <circle cx="140" cy="420" r="4" fill="#D4AF37" opacity=".4"/>
+          <!-- handle on left side -->
+          <circle cx="22" cy="240" r="8" fill="#D4AF37" opacity=".9"/>
+          <circle cx="22" cy="240" r="5" fill="#B8960C" opacity=".9"/>
+          <rect x="18" y="248" width="8" height="18" rx="2" fill="#D4AF37" opacity=".8"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- Behind doors: glow -->
+  <div class="door-behind-glow"></div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     STAGE 3 — COUPLE SCENE
+═══════════════════════════════════════════════════════════ -->
+<div id="coupleScene" aria-hidden="true">
+  <canvas id="coupleCanvas"></canvas>
+
+  <!-- Animated SVG couple illustration -->
+  <div class="couple-wrap">
+    <div class="couple-halo"></div>
+
+    <svg class="couple-svg" viewBox="0 0 340 380" xmlns="http://www.w3.org/2000/svg">
+      <!-- Background floral arch -->
+      <path d="M30,380 Q30,200 170,100 Q310,200 310,380" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity=".2"/>
+      <path d="M60,380 Q60,220 170,130 Q280,220 280,380" fill="none" stroke="#D4AF37" stroke-width="1"   opacity=".15"/>
+
+      <!-- GROOM (left) -->
+      <!-- Suit jacket - deep maroon -->
+      <path d="M90,210 Q115,205 130,210 L135,310 Q112,316 88,310 Z" fill="#4A1010" opacity=".95"/>
+      <!-- Lapels -->
+      <path d="M110,210 L115,230 L120,210" fill="#2A0808" opacity=".8"/>
+      <!-- Shirt white -->
+      <path d="M113,210 L118,240 L116,240 L112,210Z" fill="#FFFDF7" opacity=".9"/>
+      <!-- Bow tie -->
+      <path d="M108,215 L115,219 L108,223 Z" fill="#D4AF37" opacity=".8"/>
+      <path d="M122,215 L115,219 L122,223 Z" fill="#D4AF37" opacity=".8"/>
+      <circle cx="115" cy="219" r="2" fill="#D4AF37"/>
+      <!-- Trousers -->
+      <path d="M88,310 Q95,355 92,380" stroke="#2A0808" stroke-width="16" stroke-linecap="round" fill="none"/>
+      <path d="M135,310 Q128,355 131,380" stroke="#2A0808" stroke-width="16" stroke-linecap="round" fill="none"/>
+      <!-- Feet -->
+      <ellipse cx="92"  cy="382" rx="10" ry="5" fill="#1A0505"/>
+      <ellipse cx="131" cy="382" rx="10" ry="5" fill="#1A0505"/>
+      <!-- Neck -->
+      <rect x="111" y="193" width="8" height="14" fill="#C8956C"/>
+      <!-- Head (groom) -->
+      <ellipse cx="115" cy="178" rx="22" ry="24" fill="#C8956C"/>
+      <!-- Hair -->
+      <path d="M93,168 Q115,152 137,168 Q137,158 115,154 Q93,158 93,168Z" fill="#2C1A0E"/>
+      <!-- Eyes -->
+      <ellipse cx="108" cy="176" rx="3.5" ry="3" fill="#2C1A0E"/>
+      <ellipse cx="122" cy="176" rx="3.5" ry="3" fill="#2C1A0E"/>
+      <!-- eye shine -->
+      <circle cx="109" cy="175" r="1" fill="white"/>
+      <circle cx="123" cy="175" r="1" fill="white"/>
+      <!-- Smile -->
+      <path d="M108,185 Q115,191 122,185" fill="none" stroke="#8B5030" stroke-width="1.5" stroke-linecap="round"/>
+      <!-- Ears -->
+      <ellipse cx="93"  cy="178" rx="4" ry="6" fill="#C8956C"/>
+      <ellipse cx="137" cy="178" rx="4" ry="6" fill="#C8956C"/>
+
+      <!-- GROOM RIGHT ARM - extended forward, receiving ring -->
+      <g class="groom-arm">
+        <path d="M130,235 Q160,250 178,255" fill="none" stroke="#C8956C" stroke-width="10" stroke-linecap="round"/>
+        <!-- Hand open, palm up -->
+        <ellipse cx="180" cy="256" rx="12" ry="8" fill="#C8956C" transform="rotate(-15,180,256)"/>
+        <!-- Fingers -->
+        <path d="M172,250 Q168,244 173,242" stroke="#C8956C" stroke-width="4" stroke-linecap="round" fill="none"/>
+        <path d="M176,248 Q173,241 178,240" stroke="#C8956C" stroke-width="4" stroke-linecap="round" fill="none"/>
+        <path d="M181,248 Q180,240 185,240" stroke="#C8956C" stroke-width="4" stroke-linecap="round" fill="none"/>
+        <path d="M186,249 Q187,242 191,243" stroke="#C8956C" stroke-width="4" stroke-linecap="round" fill="none"/>
+        <!-- Ring on finger (groom's ring finger) -->
+        <circle cx="176" cy="244" r="4" fill="none" stroke="#D4AF37" stroke-width="2"/>
+        <circle cx="176" cy="244" r="1.5" fill="#D4AF37"/>
+      </g>
+
+      <!-- GROOM LEFT ARM - at side -->
+      <path d="M90,235 Q75,270 78,295" fill="none" stroke="#4A1010" stroke-width="10" stroke-linecap="round"/>
+      <ellipse cx="78" cy="298" rx="9" ry="7" fill="#C8956C"/>
+
+      <!-- ─── BRIDE (right) ─── -->
+      <!-- Saree / gown - soft rose & emerald -->
+      <!-- Blouse / upper body -->
+      <path d="M195,210 Q222,205 248,210 L250,255 Q222,260 193,255 Z" fill="#F9E7E7" opacity=".95"/>
+      <!-- Saree drape diagonal -->
+      <path d="M195,210 Q185,230 188,310 Q200,320 215,318 Q220,260 248,255 Q250,230 248,210Z" fill="#0F5C4D" opacity=".85"/>
+      <!-- Saree pleats at front -->
+      <path d="M210,255 Q215,290 212,318" stroke="#0A4A3D" stroke-width="3" opacity=".5" fill="none"/>
+      <path d="M217,254 Q222,288 219,317" stroke="#0A4A3D" stroke-width="3" opacity=".5" fill="none"/>
+      <!-- Saree pallu over shoulder -->
+      <path d="M248,210 Q260,200 265,230 Q270,250 260,270 Q250,280 248,255Z" fill="#D4AF37" opacity=".7"/>
+      <!-- Gold border on saree -->
+      <path d="M188,308 Q200,322 215,320 Q228,318 235,310" fill="none" stroke="#D4AF37" stroke-width="2" opacity=".8"/>
+      <!-- Skirt portion -->
+      <path d="M193,255 Q188,310 190,380 Q205,386 222,386 Q236,386 250,380 Q250,310 248,255Z" fill="#0F5C4D" opacity=".85"/>
+      <!-- Saree bottom border gold -->
+      <line x1="192" y1="375" x2="248" y2="375" stroke="#D4AF37" stroke-width="2.5" opacity=".7"/>
+      <!-- Feet -->
+      <ellipse cx="200" cy="385" rx="10" ry="4.5" fill="#C8956C"/>
+      <ellipse cx="238" cy="385" rx="10" ry="4.5" fill="#C8956C"/>
+
+      <!-- Neck -->
+      <rect x="214" y="193" width="8" height="14" fill="#D4A882"/>
+      <!-- Necklace -->
+      <path d="M207,207 Q218,214 229,207" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity=".9"/>
+      <!-- Maang tikka / head jewelry -->
+      <line x1="222" y1="155" x2="222" y2="162" stroke="#D4AF37" stroke-width="1.5"/>
+      <circle cx="222" cy="164" r="3" fill="#D4AF37"/>
+
+      <!-- Head (bride) -->
+      <ellipse cx="222" cy="175" rx="22" ry="24" fill="#D4A882"/>
+      <!-- Hair - long, dark, adorned -->
+      <path d="M200,168 Q222,150 244,168 Q244,158 222,153 Q200,158 200,168Z" fill="#1A0A05"/>
+      <!-- Hair flowers -->
+      <circle cx="202" cy="170" r="4" fill="#F9E7E7" opacity=".8"/>
+      <circle cx="244" cy="170" r="4" fill="#F9E7E7" opacity=".8"/>
+      <circle cx="222" cy="152" r="3" fill="#F9E7E7" opacity=".7"/>
+      <!-- Long hair side -->
+      <path d="M200,168 Q194,200 196,240" fill="none" stroke="#1A0A05" stroke-width="12" stroke-linecap="round"/>
+      <!-- Eyes (bride) -->
+      <ellipse cx="215" cy="175" rx="3.5" ry="3" fill="#2C1A0E"/>
+      <ellipse cx="229" cy="175" rx="3.5" ry="3" fill="#2C1A0E"/>
+      <circle cx="216" cy="174" r="1" fill="white"/>
+      <circle cx="230" cy="174" r="1" fill="white"/>
+      <!-- eyeliner flick -->
+      <path d="M211,174 Q209,173 209,172" stroke="#1A0A05" stroke-width="0.8" fill="none"/>
+      <path d="M233,174 Q235,173 235,172" stroke="#1A0A05" stroke-width="0.8" fill="none"/>
+      <!-- Smile -->
+      <path d="M215,184 Q222,190 229,184" fill="none" stroke="#A06040" stroke-width="1.5" stroke-linecap="round"/>
+      <!-- Lips -->
+      <path d="M215,184 Q222,188 229,184 Q226,191 222,192 Q218,191 215,184Z" fill="#C0504F" opacity=".7"/>
+      <!-- Ears -->
+      <ellipse cx="200" cy="176" rx="4" ry="6" fill="#D4A882"/>
+      <ellipse cx="244" cy="176" rx="4" ry="6" fill="#D4A882"/>
+      <!-- Earrings -->
+      <circle cx="200" cy="176" r="3.5" fill="#D4AF37" opacity=".9"/>
+      <circle cx="244" cy="176" r="3.5" fill="#D4AF37" opacity=".9"/>
+
+      <!-- BRIDE LEFT ARM - placing ring on groom's hand -->
+      <g class="bride-arm">
+        <path d="M195,235 Q168,248 162,254" fill="none" stroke="#D4A882" stroke-width="9" stroke-linecap="round"/>
+        <!-- Bride hand -->
+        <ellipse cx="160" cy="255" rx="11" ry="7" fill="#D4A882" transform="rotate(15,160,255)"/>
+        <!-- Bride fingers -->
+        <path d="M152,252 Q147,246 152,244" stroke="#D4A882" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+        <path d="M156,250 Q152,243 157,242" stroke="#D4A882" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+        <path d="M161,249 Q159,241 164,242" stroke="#D4A882" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+        <path d="M166,250 Q166,243 170,245" stroke="#D4A882" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+        <!-- Ring being placed - sparkle ring -->
+        <circle cx="176" cy="244" r="5"   fill="none" stroke="#FFD700" stroke-width="2.5" class="ring-sparkle"/>
+        <circle cx="176" cy="244" r="2.5" fill="#FFD700" class="ring-gem"/>
+        <!-- Ring glow -->
+        <circle cx="176" cy="244" r="9"   fill="none" stroke="#FFD700" stroke-width="1" opacity=".3" class="ring-outer"/>
+      </g>
+
+      <!-- BRIDE RIGHT ARM - resting at side -->
+      <path d="M248,235 Q262,265 260,290" fill="none" stroke="#F9E7E7" stroke-width="9" stroke-linecap="round"/>
+      <ellipse cx="260" cy="293" rx="8" ry="6" fill="#D4A882"/>
+
+      <!-- Hands connected / holding -->
+      <path d="M160,257 Q170,263 180,257" fill="none" stroke="#C8956C" stroke-width="3" opacity=".5"/>
+
+      <!-- Couple glow halo (soft, behind) -->
+      <circle cx="170" cy="220" r="90" fill="none" stroke="#D4AF37" stroke-width="0.5" opacity=".15"/>
+      <circle cx="170" cy="220" r="70" fill="none" stroke="#D4AF37" stroke-width="0.5" opacity=".1"/>
+    </svg>
+
+    <!-- Floating hearts around couple -->
+    <div class="cs-hearts" aria-hidden="true">
+      <span class="ch" style="left:15%;animation-delay:0s">❤️</span>
+      <span class="ch" style="left:75%;animation-delay:0.8s">💛</span>
+      <span class="ch" style="left:30%;animation-delay:1.4s">🌸</span>
+      <span class="ch" style="left:60%;animation-delay:0.4s">✨</span>
+      <span class="ch" style="left:85%;animation-delay:2s">❤️</span>
+      <span class="ch" style="left:10%;animation-delay:1.8s">🌺</span>
+    </div>
+  </div>
+
+  <div class="couple-text">
+    <p class="ct-names">Ravindu ❤️ Hasindi</p>
+    <p class="ct-date">11 September 2027</p>
+  </div>
+
+  <button id="skipBtn">Skip Intro ›</button>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     MAIN WEBSITE
+═══════════════════════════════════════════════════════════ -->
+<div id="mainSite" aria-hidden="true">
+  <canvas id="siteCanvas" aria-hidden="true"></canvas>
+
+  <!-- Music toggle -->
+  <button id="musicBtn" aria-label="Toggle background music"><span>♪</span></button>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <div class="nav-mono">R &amp; H</div>
+    <div class="nav-links">
+      <a href="#details">Details</a>
+      <a href="#story">Story</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#rsvp">RSVP</a>
+    </div>
+    <button id="burgerBtn" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <div id="mobileMenu" aria-hidden="true">
+    <a href="#details">Details</a>
+    <a href="#story">Story</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#rsvp">RSVP</a>
+  </div>
+
+  <!-- ══ HERO ══════════════════════════════════════════════ -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-ov"></div>
+    <div class="hero-frame" aria-hidden="true">
+      <svg class="co tl" viewBox="0 0 100 100"><path d="M8,92 L8,8 L92,8" fill="none" stroke="#D4AF37" stroke-width="1.5"/><circle cx="8" cy="8" r="3" fill="#D4AF37"/><path d="M8,50 Q30,20 50,8" fill="none" stroke="#D4AF37" stroke-width="0.8" opacity=".4"/><path d="M8,30 Q20,10 40,8" fill="none" stroke="#D4AF37" stroke-width="0.6" opacity=".3"/></svg>
+      <svg class="co tr" viewBox="0 0 100 100"><path d="M92,92 L92,8 L8,8"  fill="none" stroke="#D4AF37" stroke-width="1.5"/><circle cx="92" cy="8" r="3" fill="#D4AF37"/><path d="M92,50 Q70,20 50,8" fill="none" stroke="#D4AF37" stroke-width="0.8" opacity=".4"/><path d="M92,30 Q80,10 60,8" fill="none" stroke="#D4AF37" stroke-width="0.6" opacity=".3"/></svg>
+      <svg class="co bl" viewBox="0 0 100 100"><path d="M8,8 L8,92 L92,92"  fill="none" stroke="#D4AF37" stroke-width="1.5"/><circle cx="8" cy="92" r="3" fill="#D4AF37"/><path d="M8,50 Q30,80 50,92" fill="none" stroke="#D4AF37" stroke-width="0.8" opacity=".4"/></svg>
+      <svg class="co br" viewBox="0 0 100 100"><path d="M92,8 L92,92 L8,92"  fill="none" stroke="#D4AF37" stroke-width="1.5"/><circle cx="92" cy="92" r="3" fill="#D4AF37"/><path d="M92,50 Q70,80 50,92" fill="none" stroke="#D4AF37" stroke-width="0.8" opacity=".4"/></svg>
+    </div>
+
+    <!-- Ves Nattuwo Drummers -->
+    <div class="nattuwo nattuwo-l" aria-hidden="true">
+      <svg viewBox="0 0 110 260" xmlns="http://www.w3.org/2000/svg">
+        <!-- Ves crown -->
+        <path d="M42,32 L55,6 L68,32" fill="#D4AF37" opacity=".85"/>
+        <rect x="40" y="28" width="30" height="7" rx="3" fill="#7A1F1F" opacity=".9"/>
+        <line x1="47" y1="32" x2="44" y2="10" stroke="#D4AF37" stroke-width="1.5" opacity=".75"/>
+        <line x1="55" y1="32" x2="55" y2="6"  stroke="#D4AF37" stroke-width="2"   opacity=".9"/>
+        <line x1="63" y1="32" x2="66" y2="10" stroke="#D4AF37" stroke-width="1.5" opacity=".75"/>
+        <circle cx="44" cy="9"  r="2.5" fill="#D4AF37" opacity=".85"/>
+        <circle cx="55" cy="5"  r="3.5" fill="#D4AF37"/>
+        <circle cx="66" cy="9"  r="2.5" fill="#D4AF37" opacity=".85"/>
+        <!-- ear ornaments -->
+        <circle cx="37" cy="44" r="5.5" fill="#D4AF37" opacity=".7"/>
+        <circle cx="73" cy="44" r="5.5" fill="#D4AF37" opacity=".7"/>
+        <!-- Head -->
+        <ellipse cx="55" cy="46" rx="15" ry="16" fill="#C8956C"/>
+        <ellipse cx="50" cy="45" rx="3" ry="2.5" fill="#7A5030" opacity=".5"/>
+        <ellipse cx="60" cy="45" rx="3" ry="2.5" fill="#7A5030" opacity=".5"/>
+        <path d="M50,53 Q55,57 60,53" fill="none" stroke="#8B5030" stroke-width="1.5" stroke-linecap="round"/>
+        <!-- Neck -->
+        <rect x="51" y="61" width="8" height="8" fill="#C8956C"/>
+        <ellipse cx="55" cy="61" rx="10" ry="3" fill="none" stroke="#D4AF37" stroke-width="1.5"/>
+        <!-- Chest costume maroon -->
+        <path d="M36,70 Q55,64 74,70 L76,115 Q55,121 34,115 Z" fill="#7A1F1F" opacity=".95"/>
+        <line x1="55" y1="70" x2="55" y2="115" stroke="#D4AF37" stroke-width="1" opacity=".5"/>
+        <ellipse cx="55" cy="74" rx="11" ry="3" fill="none" stroke="#D4AF37" stroke-width="1" opacity=".65"/>
+        <ellipse cx="55" cy="85" rx="13" ry="3" fill="none" stroke="#D4AF37" stroke-width="1" opacity=".5"/>
+        <ellipse cx="55" cy="96" rx="14" ry="3" fill="none" stroke="#D4AF37" stroke-width="1" opacity=".4"/>
+        <!-- Belt -->
+        <rect x="34" y="113" width="42" height="7" rx="2" fill="#D4AF37" opacity=".8"/>
+        <!-- Davul drum on left hip -->
+        <ellipse cx="22" cy="100" rx="7.5" ry="16" fill="#8B4513" opacity=".85"/>
+        <rect x="14.5" y="84" width="15" height="32" rx="4" fill="#6B3410" opacity=".8"/>
+        <ellipse cx="29"  cy="100" rx="7.5" ry="16" fill="#A0522D" opacity=".85"/>
+        <!-- drum ropes -->
+        <line x1="16" y1="88"  x2="28" y2="90"  stroke="#D4AF37" stroke-width="0.8" opacity=".55"/>
+        <line x1="16" y1="95"  x2="28" y2="96"  stroke="#D4AF37" stroke-width="0.8" opacity=".55"/>
+        <line x1="16" y1="100" x2="28" y2="100" stroke="#D4AF37" stroke-width="0.8" opacity=".55"/>
+        <line x1="16" y1="105" x2="28" y2="104" stroke="#D4AF37" stroke-width="0.8" opacity=".55"/>
+        <line x1="16" y1="112" x2="28" y2="110" stroke="#D4AF37" stroke-width="0.8" opacity=".55"/>
+        <!-- drum shoulder strap -->
+        <path d="M29,84 Q40,74 47,70" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity=".55"/>
+        <!-- Beating arm (left) raised with stick -->
+        <g class="beat-arm beat-l">
+          <path d="M36,82 Q20,70 16,58 Q20,53 24,58 Q28,72 40,86" fill="none" stroke="#C8956C" stroke-width="7" stroke-linecap="round"/>
+          <circle cx="16" cy="58" r="4.5" fill="#C8956C"/>
+          <line x1="16" y1="58" x2="10" y2="80" stroke="#7A3A10" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="10" cy="82" r="3.5" fill="#5A2A08"/>
+        </g>
+        <!-- Support arm (right) -->
+        <path d="M74,84 Q88,94 91,100 Q88,105 84,102 Q79,94 70,88" fill="none" stroke="#C8956C" stroke-width="7" stroke-linecap="round"/>
+        <circle cx="91" cy="100" r="4.5" fill="#C8956C"/>
+        <!-- Skirt emerald -->
+        <path d="M34,120 Q26,162 28,208 Q40,218 55,218 Q70,218 82,208 Q84,162 76,120 Q55,126 34,120Z" fill="#0F5C4D" opacity=".9"/>
+        <path d="M36,132 Q55,140 74,132" fill="none" stroke="#D4AF37" stroke-width="1.2" opacity=".55"/>
+        <path d="M33,152 Q55,160 77,152" fill="none" stroke="#D4AF37" stroke-width="1.2" opacity=".45"/>
+        <path d="M31,172 Q55,180 79,172" fill="none" stroke="#D4AF37" stroke-width="1.2" opacity=".35"/>
+        <!-- Legs -->
+        <path d="M40,208 Q38,232 40,252" stroke="#C8956C" stroke-width="9" stroke-linecap="round" fill="none"/>
+        <path d="M70,208 Q72,232 70,252" stroke="#C8956C" stroke-width="9" stroke-linecap="round" fill="none"/>
+        <ellipse cx="40" cy="254" rx="10" ry="4.5" fill="#C8956C"/>
+        <ellipse cx="70" cy="254" rx="10" ry="4.5" fill="#C8956C"/>
+      </svg>
+    </div>
+
+    <div class="nattuwo nattuwo-r" aria-hidden="true">
+      <svg viewBox="0 0 110 260" xmlns="http://www.w3.org/2000/svg">
+        <!-- Ves crown (mirrored) -->
+        <path d="M42,32 L55,6 L68,32" fill="#D4AF37" opacity=".85"/>
+        <rect x="40" y="28" width="30" height="7" rx="3" fill="#7A1F1F" opacity=".9"/>
+        <line x1="47" y1="32" x2="44" y2="10" stroke="#D4AF37" stroke-width="1.5" opacity=".75"/>
+        <line x1="55" y1="32" x2="55" y2="6"  stroke="#D4AF37" stroke-width="2"   opacity=".9"/>
+        <line x1="63" y1="32" x2="66" y2="10" stroke="#D4AF37" stroke-width="1.5" opacity=".75"/>
+        <circle cx="44" cy="9"  r="2.5" fill="#D4AF37" opacity=".85"/>
+        <circle cx="55" cy="5"  r="3.5" fill="#D4AF37"/>
+        <circle cx="66" cy="9"  r="2.5" fill="#D4AF37" opacity=".85"/>
+        <circle cx="37" cy="44" r="5.5" fill="#D4AF37" opacity=".7"/>
+        <circle cx="73" cy="44" r="5.5" fill="#D4AF37" opacity=".7"/>
+        <ellipse cx="55" cy="46" rx="15" ry="16" fill="#C8956C"/>
+        <ellipse cx="50" cy="45" rx="3" ry="2.5" fill="#7A5030" opacity=".5"/>
+        <ellipse cx="60" cy="45" rx="3" ry="2.5" fill="#7A5030" opacity=".5"/>
+        <path d="M50,53 Q55,57 60,53" fill="none" stroke="#8B5030" stroke-width="1.5" stroke-linecap="round"/>
+        <rect x="51" y="61" width="8" height="8" fill="#C8956C"/>
+        <ellipse cx="55" cy="61" rx="10" ry="3" fill="none" stroke="#D4AF37" stroke-width="1.5"/>
+        <path d="M36,70 Q55,64 74,70 L76,115 Q55,121 34,115 Z" fill="#7A1F1F" opacity=".95"/>
+        <line x1="55" y1="70" x2="55" y2="115" stroke="#D4AF37" stroke-width="1" opacity=".5"/>
+        <ellipse cx="55" cy="74" rx="11" ry="3" fill="none" stroke="#D4AF37" stroke-width="1" opacity=".65"/>
+        <ellipse cx="55" cy="85" rx="13" ry="3" fill="none" stroke="#D4AF37" stroke-width="1" opacity=".5"/>
+        <ellipse cx="55" cy="96" rx="14" ry="3" fill="none" stroke="#D4AF37" stroke-width="1" opacity=".4"/>
+        <rect x="34" y="113" width="42" height="7" rx="2" fill="#D4AF37" opacity=".8"/>
+        <!-- Drum on RIGHT side -->
+        <ellipse cx="88" cy="100" rx="7.5" ry="16" fill="#8B4513" opacity=".85"/>
+        <rect x="80.5" y="84" width="15" height="32" rx="4" fill="#6B3410" opacity=".8"/>
+        <ellipse cx="81" cy="100" rx="7.5" ry="16" fill="#A0522D" opacity=".85"/>
+        <line x1="82" y1="88"  x2="94" y2="90"  stroke="#D4AF37" stroke-width="0.8" opacity=".55"/>
+        <line x1="82" y1="95"  x2="94" y2="96"  stroke="#D4AF37" stroke-width="0.8" opacity=".55"/>
+        <line x1="82" y1="100" x2="94" y2="100" stroke="#D4AF37" stroke-width="0.8" opacity=".55"/>
+        <line x1="82" y1="105" x2="94" y2="104" stroke="#D4AF37" stroke-width="0.8" opacity=".55"/>
+        <line x1="82" y1="112" x2="94" y2="110" stroke="#D4AF37" stroke-width="0.8" opacity=".55"/>
+        <path d="M81,84 Q70,74 63,70" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity=".55"/>
+        <!-- RIGHT ARM beating — offset phase -->
+        <g class="beat-arm beat-r">
+          <path d="M74,82 Q90,70 94,58 Q90,53 86,58 Q82,72 70,86" fill="none" stroke="#C8956C" stroke-width="7" stroke-linecap="round"/>
+          <circle cx="94" cy="58" r="4.5" fill="#C8956C"/>
+          <line x1="94" y1="58" x2="100" y2="80" stroke="#7A3A10" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="100" cy="82" r="3.5" fill="#5A2A08"/>
+        </g>
+        <!-- Support arm left -->
+        <path d="M36,84 Q22,94 19,100 Q22,105 26,102 Q31,94 40,88" fill="none" stroke="#C8956C" stroke-width="7" stroke-linecap="round"/>
+        <circle cx="19" cy="100" r="4.5" fill="#C8956C"/>
+        <!-- Skirt -->
+        <path d="M34,120 Q26,162 28,208 Q40,218 55,218 Q70,218 82,208 Q84,162 76,120 Q55,126 34,120Z" fill="#0F5C4D" opacity=".9"/>
+        <path d="M36,132 Q55,140 74,132" fill="none" stroke="#D4AF37" stroke-width="1.2" opacity=".55"/>
+        <path d="M33,152 Q55,160 77,152" fill="none" stroke="#D4AF37" stroke-width="1.2" opacity=".45"/>
+        <path d="M31,172 Q55,180 79,172" fill="none" stroke="#D4AF37" stroke-width="1.2" opacity=".35"/>
+        <path d="M40,208 Q38,232 40,252" stroke="#C8956C" stroke-width="9" stroke-linecap="round" fill="none"/>
+        <path d="M70,208 Q72,232 70,252" stroke="#C8956C" stroke-width="9" stroke-linecap="round" fill="none"/>
+        <ellipse cx="40" cy="254" rx="10" ry="4.5" fill="#C8956C"/>
+        <ellipse cx="70" cy="254" rx="10" ry="4.5" fill="#C8956C"/>
+      </svg>
+    </div>
+
+    <!-- Oil lamps -->
+    <div class="lamp lamp-l" aria-hidden="true">
+      <svg viewBox="0 0 60 120" xmlns="http://www.w3.org/2000/svg">
+        <ellipse class="fl"  cx="30" cy="14" rx="5" ry="9"  fill="#FFB347" opacity=".9"/>
+        <ellipse class="fl2" cx="30" cy="16" rx="2.5" ry="5" fill="#FFF4C2"/>
+        <rect x="29" y="22" width="2" height="5" fill="#8B4513"/>
+        <path d="M16,27 Q30,23 44,27 Q47,39 41,46 Q30,50 19,46 Q13,39 16,27Z" fill="#D4AF37"/>
+        <ellipse cx="30" cy="27" rx="14" ry="4" fill="#B8960C"/>
+        <rect x="28" y="50" width="4" height="16" fill="#B8960C"/>
+        <ellipse cx="30" cy="66" rx="9" ry="3.5" fill="#D4AF37"/>
+        <rect x="28" y="69" width="4" height="20" fill="#B8960C"/>
+        <path d="M12,90 Q30,86 48,90 L50,97 Q30,101 10,97Z" fill="#D4AF37"/>
+        <ellipse cx="30" cy="97" rx="20" ry="4" fill="#B8960C"/>
+      </svg>
+    </div>
+    <div class="lamp lamp-r" aria-hidden="true">
+      <svg viewBox="0 0 60 120" xmlns="http://www.w3.org/2000/svg">
+        <ellipse class="fl"  cx="30" cy="14" rx="5" ry="9"  fill="#FFB347" opacity=".9"/>
+        <ellipse class="fl2" cx="30" cy="16" rx="2.5" ry="5" fill="#FFF4C2"/>
+        <rect x="29" y="22" width="2" height="5" fill="#8B4513"/>
+        <path d="M16,27 Q30,23 44,27 Q47,39 41,46 Q30,50 19,46 Q13,39 16,27Z" fill="#D4AF37"/>
+        <ellipse cx="30" cy="27" rx="14" ry="4" fill="#B8960C"/>
+        <rect x="28" y="50" width="4" height="16" fill="#B8960C"/>
+        <ellipse cx="30" cy="66" rx="9" ry="3.5" fill="#D4AF37"/>
+        <rect x="28" y="69" width="4" height="20" fill="#B8960C"/>
+        <path d="M12,90 Q30,86 48,90 L50,97 Q30,101 10,97Z" fill="#D4AF37"/>
+        <ellipse cx="30" cy="97" rx="20" ry="4" fill="#B8960C"/>
+      </svg>
+    </div>
+
+    <div class="hero-content">
+      <p class="h-pre">~ Together With Their Families ~</p>
+      <div class="h-names">
+        <span class="h-g">Ravindu</span>
+        <div class="h-div">
+          <svg viewBox="0 0 120 28" xmlns="http://www.w3.org/2000/svg"><line x1="0" y1="14" x2="38" y2="14" stroke="#D4AF37" stroke-width="1"/><path d="M46,14 Q52,6 58,14 Q64,22 70,14" fill="none" stroke="#D4AF37" stroke-width="1.5"/><line x1="78" y1="14" x2="120" y2="14" stroke="#D4AF37" stroke-width="1"/><circle cx="42" cy="14" r="2" fill="#D4AF37"/><circle cx="74" cy="14" r="2" fill="#D4AF37"/></svg>
+          <span class="and">&amp;</span>
+          <svg viewBox="0 0 120 28" xmlns="http://www.w3.org/2000/svg"><line x1="0" y1="14" x2="38" y2="14" stroke="#D4AF37" stroke-width="1"/><path d="M46,14 Q52,6 58,14 Q64,22 70,14" fill="none" stroke="#D4AF37" stroke-width="1.5"/><line x1="78" y1="14" x2="120" y2="14" stroke="#D4AF37" stroke-width="1"/><circle cx="42" cy="14" r="2" fill="#D4AF37"/><circle cx="74" cy="14" r="2" fill="#D4AF37"/></svg>
+        </div>
+        <span class="h-b">Hasindi</span>
+      </div>
+      <p class="h-invite">REQUEST THE PLEASURE OF YOUR COMPANY</p>
+      <div class="date-badge">
+        <span class="db-d">11</span><span class="db-sep">·</span>
+        <span class="db-m">September</span><span class="db-sep">·</span>
+        <span class="db-y">2027</span>
+      </div>
+      <p class="h-loc">The Covanro, Katunayake, Sri Lanka</p>
+      <a href="#details" class="scroll-btn">
+        <span>Discover More</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="18" height="18"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ══ BLESSING ══════════════════════════════════════════ -->
+  <section id="blessing" class="sec rv">
+    <div class="sec-glow"></div>
+    <div class="blessing-body">
+      <p class="sinhala">සුභ මංගලම්</p>
+      <div class="gold-rule">
+        <svg viewBox="0 0 280 20" xmlns="http://www.w3.org/2000/svg" width="280">
+          <line x1="0" y1="10" x2="88" y2="10" stroke="#D4AF37" stroke-width="1" opacity=".5"/>
+          <path d="M97,10 L105,4 L113,10 L105,16Z" fill="#D4AF37" opacity=".8"/>
+          <circle cx="140" cy="10" r="5" fill="none" stroke="#D4AF37" stroke-width="1.5"/>
+          <circle cx="140" cy="10" r="2" fill="#D4AF37"/>
+          <path d="M167,10 L175,4 L183,10 L175,16Z" fill="#D4AF37" opacity=".8"/>
+          <line x1="192" y1="10" x2="280" y2="10" stroke="#D4AF37" stroke-width="1" opacity=".5"/>
+        </svg>
+      </div>
+      <blockquote>"May your lives be filled with love, happiness, and endless blessings."</blockquote>
+      <p class="q-attr">~ Where there is love, there is life ~</p>
+    </div>
+  </section>
+
+  <!-- ══ COUNTDOWN ═════════════════════════════════════════ -->
+  <section id="countdown" class="sec rv">
+    <div class="sec-header">
+      <p class="sec-pre">The Big Day</p>
+      <h2 class="sec-title">Counting Down</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="cd-wrap">
+      <div class="cd-b"><span class="cd-n" id="cdD">000</span><span class="cd-l">Days</span></div>
+      <span class="cd-c">:</span>
+      <div class="cd-b"><span class="cd-n" id="cdH">00</span><span class="cd-l">Hours</span></div>
+      <span class="cd-c">:</span>
+      <div class="cd-b"><span class="cd-n" id="cdM">00</span><span class="cd-l">Minutes</span></div>
+      <span class="cd-c">:</span>
+      <div class="cd-b"><span class="cd-n" id="cdS">00</span><span class="cd-l">Seconds</span></div>
+    </div>
+    <p class="cd-tag">Until we say "I Do"</p>
+  </section>
+
+  <!-- ══ DETAILS ════════════════════════════════════════════ -->
+  <section id="details" class="sec rv">
+    <div class="sec-header">
+      <p class="sec-pre">The Celebration</p>
+      <h2 class="sec-title">Wedding Details</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="dtl-grid">
+      <div class="dtl-card gc">
+        <div class="dtl-icon">📅</div>
+        <h3>Date</h3>
+        <p class="dtl-val">September 11, 2027</p>
+        <p class="dtl-sub">Friday</p>
+      </div>
+      <div class="dtl-card gc">
+        <div class="dtl-icon">⏰</div>
+        <h3>Time</h3>
+        <p class="dtl-val">10:30 AM</p>
+        <p class="dtl-sub">Ceremony begins promptly</p>
+      </div>
+      <div class="dtl-card gc">
+        <div class="dtl-icon">📍</div>
+        <h3>Venue</h3>
+        <p class="dtl-val">The Covanro</p>
+        <p class="dtl-sub">Katunayake, Sri Lanka</p>
+      </div>
+    </div>
+    <a href="https://maps.app.goo.gl/qumTLMHFyZhzNeSR9" target="_blank" rel="noopener" class="btn-gold map-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      View Location on Map
+    </a>
+  </section>
+
+  <!-- ══ STORY ══════════════════════════════════════════════ -->
+  <section id="story" class="sec rv">
+    <div class="sec-header">
+      <p class="sec-pre">Our Journey</p>
+      <h2 class="sec-title">Our Story</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="story-wrap">
+      <div class="story-card gc">
+        <p class="l-open">Dear Friends &amp; Family,</p>
+        <p>Two hearts, one beautiful story — and now, one extraordinary day we have dreamed of together.</p>
+        <p>Our journey has been filled with laughter, shared dreams, and a growing certainty that life is infinitely richer side by side.</p>
+        <p>We stand at the threshold of forever, and we cannot imagine sharing this sacred step without you.</p>
+        <div class="stl">
+          <div class="stl-i"><div class="stl-d"></div><div><p class="stl-y">The Beginning</p><p class="stl-t">Two paths crossed, and nothing was ever the same again.</p></div></div>
+          <div class="stl-i"><div class="stl-d"></div><div><p class="stl-y">The Promise</p><p class="stl-t">Under the golden light of a beautiful evening, he asked. She said yes.</p></div></div>
+          <div class="stl-i"><div class="stl-d"></div><div><p class="stl-y">September 11, 2027</p><p class="stl-t">Forever begins here, surrounded by those we love most.</p></div></div>
+        </div>
+        <p class="l-close">With all our love,<span class="sig">Ravindu &amp; Hasindi</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ GALLERY ════════════════════════════════════════════ -->
+  <section id="gallery" class="sec rv">
+    <div class="sec-header">
+      <p class="sec-pre">Moments</p>
+      <h2 class="sec-title">Our Gallery</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="gal">
+      <div class="gi" data-ei="🌸" data-et="Photo 1"><div class="gph g1"><span>🌸</span><small>Photo 1</small></div><div class="gov"><span>View</span></div></div>
+      <div class="gi tall" data-ei="💑" data-et="Photo 2"><div class="gph g2"><span>💑</span><small>Photo 2</small></div><div class="gov"><span>View</span></div></div>
+      <div class="gi" data-ei="🌺" data-et="Photo 3"><div class="gph g3"><span>🌺</span><small>Photo 3</small></div><div class="gov"><span>View</span></div></div>
+      <div class="gi wide" data-ei="💍" data-et="Photo 4"><div class="gph g4"><span>💍</span><small>Photo 4</small></div><div class="gov"><span>View</span></div></div>
+      <div class="gi" data-ei="🌿" data-et="Photo 5"><div class="gph g5"><span>🌿</span><small>Photo 5</small></div><div class="gov"><span>View</span></div></div>
+      <div class="gi" data-ei="✨" data-et="Photo 6"><div class="gph g6"><span>✨</span><small>Photo 6</small></div><div class="gov"><span>View</span></div></div>
+    </div>
+    <p class="gal-note">📷 Replace the placeholder divs with &lt;img&gt; tags pointing to your photos</p>
+  </section>
+
+  <!-- ══ TIMELINE ═══════════════════════════════════════════ -->
+  <section id="timeline" class="sec rv">
+    <div class="sec-header">
+      <p class="sec-pre">The Day</p>
+      <h2 class="sec-title">Event Schedule</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="evtl">
+      <div class="ei"><p class="et">9:00 AM</p><div class="edw"><div class="ed"></div></div><div class="ec gc"><span class="eic">🌸</span><h3>Guest Arrival</h3><p>Warmly welcomed with floral greetings and refreshments.</p></div></div>
+      <div class="ei"><p class="et">10:30 AM</p><div class="edw"><div class="ed"></div></div><div class="ec gc"><span class="eic">🏛️</span><h3>Wedding Ceremony</h3><p>The sacred ceremony begins. Witness the union of two hearts.</p></div></div>
+      <div class="ei"><p class="et">12:00 PM</p><div class="edw"><div class="ed"></div></div><div class="ec gc"><span class="eic">🥂</span><h3>Wedding Lunch</h3><p>A lavish feast celebrating our union with traditional flavours.</p></div></div>
+      <div class="ei"><p class="et">2:00 PM</p><div class="edw"><div class="ed"></div></div><div class="ec gc"><span class="eic">🥁</span><h3>Ves Nattuwo Performance</h3><p>Traditional Ves Nattuwo drummers fill the air with rhythm and spirit.</p></div></div>
+      <div class="ei"><p class="et">4:00 PM</p><div class="edw"><div class="ed"></div></div><div class="ec gc"><span class="eic">🎂</span><h3>Cake Cutting</h3><p>The sweetest moment — sharing joy with every slice.</p></div></div>
+      <div class="ei"><p class="et">Evening</p><div class="edw"><div class="ed"></div></div><div class="ec gc"><span class="eic">🌙</span><h3>Evening Reception</h3><p>Dancing, music, and celebration as we farewell a magical day.</p></div></div>
+    </div>
+  </section>
+
+  <!-- ══ DRESS CODE ═════════════════════════════════════════ -->
+  <section id="dresscode" class="sec rv">
+    <div class="sec-header">
+      <p class="sec-pre">Attire</p>
+      <h2 class="sec-title">Dress Code</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="dc gc">
+      <div class="swatches">
+        <div class="sw" style="background:#FFFDF7"></div>
+        <div class="sw" style="background:#D4AF37"></div>
+        <div class="sw" style="background:#7A1F1F"></div>
+        <div class="sw" style="background:#0F5C4D"></div>
+        <div class="sw" style="background:#F9E7E7"></div>
+      </div>
+      <h3>Formal Elegance</h3>
+      <p>We invite our guests to dress in formal or traditional attire within our wedding palette. Let the day be as radiant as the love that brings us together.</p>
+      <div class="dc-rows">
+        <div class="dc-row"><span>👘</span><span>Ladies: Saree or formal gown in our palette colours</span></div>
+        <div class="dc-row"><span>🎩</span><span>Gentlemen: National or formal wear in rich tones</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ RSVP ══════════════════════════════════════════════ -->
+  <section id="rsvp" class="sec rv">
+    <div class="sec-header">
+      <p class="sec-pre">Join Us</p>
+      <h2 class="sec-title">RSVP</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="rsvp-wrap gc">
+      <p class="rsvp-intro">Please confirm your attendance by <strong>August 1, 2027</strong>. We cannot wait to celebrate with you.</p>
+      <div id="rsvpForm">
+        <div class="form-row">
+          <div class="fg"><label for="gN">Full Name *</label><input type="text" id="gN" placeholder="Your full name" autocomplete="name"/></div>
+          <div class="fg"><label for="gE">Email *</label><input type="email" id="gE" placeholder="your@email.com" autocomplete="email"/></div>
+        </div>
+        <div class="form-row">
+          <div class="fg"><label for="gC">Number of Guests</label><select id="gC"><option value="1">1 — Just me</option><option value="2" selected>2 — Plus one</option><option value="3">3</option><option value="4">4</option><option value="5">5+</option></select></div>
+          <div class="fg"><label>Attending?</label>
+            <div class="att-btns">
+              <button type="button" class="att active" data-v="yes">Joyfully Accept</button>
+              <button type="button" class="att" data-v="no">Regretfully Decline</button>
+            </div>
+          </div>
+        </div>
+        <div class="fg full"><label for="gMsg">Message / Dietary Notes</label><textarea id="gMsg" rows="3" placeholder="Any notes or a message for the couple…"></textarea></div>
+        <button type="button" id="rsvpBtn" class="btn-gold">
+          <span id="rsvpTxt">Send with Love ❤️</span>
+        </button>
+      </div>
+      <div id="rsvpOk" hidden>
+        <div class="ok-icon">💐</div>
+        <h3>Thank you, dear friend!</h3>
+        <p>Your RSVP has been received with joy. We cannot wait to celebrate with you.</p>
+        <p class="ok-sin">සුභ මංගලම්</p>
+      </div>
+      <canvas id="confettiCvs" aria-hidden="true"></canvas>
+    </div>
+  </section>
+
+  <!-- ══ THANK YOU ══════════════════════════════════════════ -->
+  <section id="thankyou" class="sec rv">
+    <div class="ty">
+      <svg class="ty-lotus" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <ellipse cx="50" cy="50" rx="9" ry="25" transform="rotate(0,50,50)"   fill="#D4AF37" opacity=".6"/>
+        <ellipse cx="50" cy="50" rx="9" ry="25" transform="rotate(45,50,50)"  fill="#D4AF37" opacity=".5"/>
+        <ellipse cx="50" cy="50" rx="9" ry="25" transform="rotate(90,50,50)"  fill="#D4AF37" opacity=".6"/>
+        <ellipse cx="50" cy="50" rx="9" ry="25" transform="rotate(135,50,50)" fill="#D4AF37" opacity=".5"/>
+        <ellipse cx="50" cy="50" rx="9" ry="25" transform="rotate(180,50,50)" fill="#D4AF37" opacity=".6"/>
+        <ellipse cx="50" cy="50" rx="9" ry="25" transform="rotate(225,50,50)" fill="#D4AF37" opacity=".5"/>
+        <ellipse cx="50" cy="50" rx="9" ry="25" transform="rotate(270,50,50)" fill="#D4AF37" opacity=".6"/>
+        <ellipse cx="50" cy="50" rx="9" ry="25" transform="rotate(315,50,50)" fill="#D4AF37" opacity=".5"/>
+        <circle cx="50" cy="50" r="10" fill="#D4AF37"/>
+        <circle cx="50" cy="50" r="4.5" fill="#FFFDF7"/>
+      </svg>
+      <h2 class="ty-title">With Gratitude &amp; Love</h2>
+      <p class="ty-body">To each of you who has been part of our story — thank you. Your love, blessings, and presence mean the world to us. We are honoured to share this day with you.</p>
+      <p class="sinhala sm">සුභ මංගලම්</p>
+      <p class="ty-names">Ravindu &amp; Hasindi</p>
+      <p class="ty-date">11 · IX · MMXXVII</p>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ═════════════════════════════════════════════ -->
+  <footer>
+    <svg viewBox="0 0 320 16" width="280" aria-hidden="true"><line x1="0" y1="8" x2="118" y2="8" stroke="#D4AF37" stroke-width="1" opacity=".3"/><path d="M127,8 L135,2 L143,8 L135,14Z" fill="#D4AF37" opacity=".5"/><circle cx="160" cy="8" r="4" fill="none" stroke="#D4AF37" stroke-width="1" opacity=".6"/><circle cx="160" cy="8" r="1.5" fill="#D4AF37" opacity=".6"/><path d="M177,8 L185,2 L193,8 L185,14Z" fill="#D4AF37" opacity=".5"/><line x1="202" y1="8" x2="320" y2="8" stroke="#D4AF37" stroke-width="1" opacity=".3"/></svg>
+    <p class="ft-logo">R &amp; H</p>
+    <p class="ft-love">With Love, Ravindu &amp; Hasindi</p>
+    <p class="ft-info">September 11, 2027 · The Covanro, Katunayake · Sri Lanka</p>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button id="lbX" aria-label="Close">✕</button>
+    <div id="lbBody"></div>
+  </div>
+</div><!-- end #mainSite -->
+
+<script src="script.js"></script>
+</body>
+</html>
